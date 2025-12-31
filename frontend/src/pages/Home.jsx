@@ -8,7 +8,7 @@ import {
   useSpring,
 } from "framer-motion";
 import SEOHead from "../components/SEOHead";
-import DailySpecial from "../components/DailySpecial";
+import DailySpecial from "../components/dailySpecial";
 import Accessibility from "../components/Accessibility";
 import RestaurantHighlights from "../components/RestaurantHighlights";
 import Review from "../components/Review";
